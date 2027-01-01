@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>آتی نما هاست | میزبانی ویدئو</title>
+  <meta name="description" content="آپلود و میزبانی سریع ویدئو با لینک مشاهده مستقیم">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="آتی نما هاست">
+      <span class="brand-icon">▶</span>
+      <span><b>آتی نما هاست</b><small>AtiNama Host</small></span>
+    </a>
+    <span class="status"><i></i> میزبانی ویدئو</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">VIDEO HOSTING · SIMPLE & FAST</div>
+      <h1>ویدئوت رو آپلود کن،<br><em>لینکش رو تحویل بگیر.</em></h1>
+      <p>ویدئوها را در فضای ابری ذخیره کن و لینک عمومی مشاهده مستقیم بساز.</p>
+    </section>
+
+    <section class="upload-card">
+      <div class="card-heading">
+        <div><h2>آپلود ویدئو</h2><p>فرمت‌های MP4، WebM و MOV پشتیبانی می‌شوند.</p></div>
+        <span class="cloud-icon">☁</span>
+      </div>
+
+      <label class="dropzone" id="dropzone" for="fileInput">
+        <span class="upload-symbol">↑</span>
+        <strong>فایل ویدئویی را انتخاب کن</strong>
+        <span>یا آن را اینجا بکش و رها کن</span>
+        <small>حداکثر حجم این نسخه: ۵۰۰ مگابایت</small>
+        <input id="fileInput" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" hidden>
+      </label>
+
+      <div id="fileInfo" class="file-info hidden">
+        <span class="file-badge">MP4</span>
+        <div class="file-meta"><b id="fileName"></b><small id="fileSize"></small></div>
+        <button id="clearFile" class="icon-button" type="button" aria-label="حذف فایل">×</button>
+      </div>
+
+      <div class="progress-wrap hidden" id="progressWrap">
+        <div class="progress-label"><span id="progressText">در حال آماده‌سازی...</span><b id="progressPercent">0%</b></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+      </div>
+
+      <button id="uploadBtn" class="primary-button" type="button" disabled>آپلود و دریافت لینک <span>←</span></button>
+      <p id="message" class="message" role="status"></p>
+
+      <section id="result" class="result hidden">
+        <div class="result-title">ویدئو با موفقیت آپلود شد <span>✓</span></div>
+        <label for="videoLink">لینک مشاهده مستقیم</label>
+        <div class="link-row">
+          <input id="videoLink" readonly>
+          <button id="copyBtn" type="button">کپی لینک</button>
+        </div>
+        <a id="openLink" class="open-link" target="_blank" rel="noopener">مشاهده ویدئو در صفحه جدید ↗</a>
+      </section>
+    </section>
+
+    <section class="features">
+      <div><span>⚡</span><b>آپلود مستقیم</b><small>ارسال فایل از مرورگر به فضای ابری</small></div>
+      <div><span>🔗</span><b>لینک عمومی</b><small>اشتراک‌گذاری آسان ویدئو</small></div>
+      <div><span>📱</span><b>سازگار با موبایل</b><small>طراحی واکنش‌گرا</small></div>
+    </section>
+    <footer>© آتی نما هاست · ساخته‌شده برای میزبانی ساده ویدئو</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
